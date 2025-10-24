@@ -23,6 +23,12 @@ class DatabaseSeeder extends Seeder
             'password' => bcrypt('admin')
         ]);
 
+        User::factory()->create([
+            'name' => 'Test User',
+            'email' => 'test@local.tld',
+            'password' => bcrypt('test')
+        ]);
+
         $this->call([
             AdvertiesSeeder::class,
             SettingSeeder::class,
